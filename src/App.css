@@ -1,0 +1,212 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #f1f5f9;
+  color: #0f172a;
+  line-height: 1.5;
+}
+
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar institucional */
+.navbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.navbar-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0.85rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.brand-logo {
+  height: 46px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #334155;
+  font-size: 0.92rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #163a5f;
+}
+
+.nav-badge {
+  background-color: #163a5f;
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.45rem 0.9rem;
+  border-radius: 6px;
+  letter-spacing: 0.02em;
+}
+
+/* Contenedor principal */
+.main-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5rem 1.25rem;
+}
+
+.institutional-card {
+  width: 100%;
+  max-width: 980px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.07);
+}
+
+.card-top-bar {
+  height: 6px;
+  width: 100%;
+  background: linear-gradient(90deg, #163a5f 0%, #1e4d78 70%, #8c2633 100%);
+}
+
+.card-header {
+  padding: 2rem 2rem 1.5rem;
+  text-align: center;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #8c2633;
+  margin-bottom: 0.5rem;
+}
+
+.card-header h1 {
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-weight: 800;
+  color: #163a5f;
+  margin-bottom: 0.4rem;
+}
+
+.subtitle {
+  font-size: 0.98rem;
+  color: #475569;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+/* Mapa centrado y responsivo */
+.map-wrapper {
+  width: calc(100% - 4rem);
+  height: 430px;
+  margin: 0 auto;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+}
+
+.map-wrapper iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+/* Tarjetas de información inferior */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  padding: 1.5rem 2rem 2rem;
+}
+
+.info-box {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 1rem 1.15rem;
+  text-align: left;
+}
+
+.info-box h3 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #163a5f;
+  margin-bottom: 0.3rem;
+}
+
+.info-box p {
+  font-size: 0.85rem;
+  color: #475569;
+}
+
+/* Footer */
+.footer {
+  background-color: #ffffff;
+  border-top: 1px solid #e2e8f0;
+  padding: 1.1rem 1.5rem;
+  text-align: center;
+  font-size: 0.82rem;
+  color: #64748b;
+}
+
+/* Responsivo para celulares y tablets */
+@media (max-width: 768px) {
+  .navbar-inner {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .nav-links {
+    justify-content: center;
+    gap: 0.85rem;
+  }
+
+  .card-header {
+    padding: 1.5rem 1.25rem 1.15rem;
+  }
+
+  .map-wrapper {
+    width: calc(100% - 2.5rem);
+    height: 320px;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+    padding: 1.25rem;
+  }
+}
